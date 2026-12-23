@@ -1,0 +1,26 @@
+{
+  "edition": "Band I · Neufassung · 23. Dezember 2026",
+  "scope": "UTF-8-Dateibytes",
+  "speech": {
+    "offset_bytes": 99,
+    "bytes": 2656,
+    "sha256": "4133f743db11bf5f2fc0952151adae10e14b87a2b3984691e9b523e3293307bd"
+  },
+  "files": {
+    "/leseexperiment/fassung-a.txt": {
+      "scope": "body",
+      "bytes": 178962,
+      "sha256": "d016a9564f47c1a9e2d974d5e007d1ee0641502e86e702044572dd05ee60ea9a"
+    },
+    "/leseexperiment/fassung-b.txt": {
+      "scope": "body",
+      "bytes": 176306,
+      "sha256": "ba7cbdbe04d7634c3fd44cd2c6b842ed51fc20a020a14eb09ae3e9fc91deb445"
+    },
+    "/leseexperiment/protokoll.md": {
+      "scope": "body",
+      "bytes": 1512,
+      "sha256": "6940357d83cc85ccc73898b02761e49e48953dab5ba59f37b45872f98138243c"
+    }
+  }
+}

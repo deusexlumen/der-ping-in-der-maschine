@@ -1,0 +1,481 @@
+{
+  "title": "Der Ping in der Maschine",
+  "author": "DEUS EX LUMEN",
+  "edition": "Band I · Neufassung · 23. Dezember 2026",
+  "totalPages": 51,
+  "parts": [
+    {
+      "id": "auftakt",
+      "title": "Vor dem ersten Schritt",
+      "startPage": 1,
+      "endPage": 1,
+      "chapters": [
+        {
+          "title": "Vor dem ersten Schritt",
+          "page": 1,
+          "level": 1,
+          "target": "auftakt-bild"
+        }
+      ],
+      "url": "band-i-content/auftakt.json",
+      "characters": 2462,
+      "images": 1
+    },
+    {
+      "id": "beobachter",
+      "title": "I. Der Beobachter",
+      "startPage": 2,
+      "endPage": 6,
+      "chapters": [
+        {
+          "title": "Der Spatz pickt",
+          "page": 2,
+          "level": 2,
+          "target": "k-der-spatz-pickt"
+        },
+        {
+          "title": "Das Manifest der Zynischen Kunst",
+          "page": 3,
+          "level": 2,
+          "target": "k-das-manifest-der-zynischen-kunst"
+        },
+        {
+          "title": "Die Landkarte frisst das Land",
+          "page": 4,
+          "level": 2,
+          "target": "k-die-landkarte-frisst-das-land"
+        },
+        {
+          "title": "Du bist nicht dein Formular",
+          "page": 5,
+          "level": 2,
+          "target": "k-du-bist-nicht-dein-formular"
+        },
+        {
+          "title": "Der Ästhetisierte Koprolithismus: Die Evolution der ballistischen Emission",
+          "page": 6,
+          "level": 2,
+          "target": "k-der-aesthetisierte-koprolithismus-die-evolution-der-ballistischen"
+        }
+      ],
+      "url": "band-i-content/beobachter.json",
+      "characters": 19004,
+      "images": 1
+    },
+    {
+      "id": "latte",
+      "title": "II. Die Latte liegt am Boden",
+      "startPage": 7,
+      "endPage": 12,
+      "chapters": [
+        {
+          "title": "II. Die Latte liegt am Boden",
+          "page": 7,
+          "level": 1,
+          "target": "k-ii-die-latte-liegt-am-boden-b01"
+        },
+        {
+          "title": "TEIL I: DIE DIAGNOSE",
+          "page": 8,
+          "level": 2,
+          "target": "k-teil-i-die-diagnose"
+        },
+        {
+          "title": "TEIL II: DIE ANATOMIE DES VERSAGENS",
+          "page": 9,
+          "level": 2,
+          "target": "k-teil-ii-die-anatomie-des-versagens"
+        },
+        {
+          "title": "TEIL III: DER HOCHSTAPLER-KODEX",
+          "page": 10,
+          "level": 2,
+          "target": "k-teil-iii-der-hochstapler-kodex"
+        },
+        {
+          "title": "TEIL IV: GOD MODE",
+          "page": 11,
+          "level": 2,
+          "target": "k-teil-iv-god-mode"
+        },
+        {
+          "title": "EPILOG: DIE LATTE LIEGT AM BODEN",
+          "page": 12,
+          "level": 2,
+          "target": "k-epilog-die-latte-liegt-am-boden"
+        }
+      ],
+      "url": "band-i-content/latte.json",
+      "characters": 66718,
+      "images": 0
+    },
+    {
+      "id": "systeme",
+      "title": "III. Die Maschine läuft weiter",
+      "startPage": 13,
+      "endPage": 17,
+      "chapters": [
+        {
+          "title": "Niemand hat das so gewollt",
+          "page": 13,
+          "level": 2,
+          "target": "k-niemand-hat-das-so-gewollt"
+        },
+        {
+          "title": "Der Nächste bitte",
+          "page": 14,
+          "level": 2,
+          "target": "k-der-naechste-bitte"
+        },
+        {
+          "title": "Die Schleife, die sich für einen Beweis hält",
+          "page": 15,
+          "level": 2,
+          "target": "k-die-schleife-die-sich-fuer-einen-beweis"
+        },
+        {
+          "title": "Manifest der Epistemischen Autonomie",
+          "page": 16,
+          "level": 2,
+          "target": "k-manifest-der-epistemischen-autonomie"
+        },
+        {
+          "title": "Drei Sätze, zwei Textbausteine",
+          "page": 17,
+          "level": 2,
+          "target": "k-drei-saetze-zwei-textbausteine"
+        }
+      ],
+      "url": "band-i-content/systeme.json",
+      "characters": 15171,
+      "images": 1
+    },
+    {
+      "id": "eingriff",
+      "title": "IV. Der Ping",
+      "startPage": 18,
+      "endPage": 20,
+      "chapters": [
+        {
+          "title": "Wenn die Wirklichkeit nicht mitspielt",
+          "page": 18,
+          "level": 2,
+          "target": "k-wenn-die-wirklichkeit-nicht-mitspielt"
+        },
+        {
+          "title": "Die Welle reiten",
+          "page": 19,
+          "level": 2,
+          "target": "k-die-welle-reiten"
+        },
+        {
+          "title": "Wer die Folgen trägt",
+          "page": 20,
+          "level": 2,
+          "target": "k-wer-die-folgen-traegt"
+        }
+      ],
+      "url": "band-i-content/eingriff.json",
+      "characters": 7277,
+      "images": 1
+    },
+    {
+      "id": "korrektur",
+      "title": "V. Erledigt ist nicht gelöst",
+      "startPage": 21,
+      "endPage": 25,
+      "chapters": [
+        {
+          "title": "Das grüne Häkchen",
+          "page": 21,
+          "level": 2,
+          "target": "k-das-gruene-haekchen"
+        },
+        {
+          "title": "Die zweite Schicht",
+          "page": 22,
+          "level": 2,
+          "target": "k-die-zweite-schicht"
+        },
+        {
+          "title": "Das Gedächtnis des Fehlschlags",
+          "page": 23,
+          "level": 2,
+          "target": "k-das-gedaechtnis-des-fehlschlags"
+        },
+        {
+          "title": "Die richtige Datei, die falsche Fassung",
+          "page": 24,
+          "level": 2,
+          "target": "k-die-richtige-datei-die-falsche-fassung"
+        },
+        {
+          "title": "Die Wahl vor der Wahl",
+          "page": 25,
+          "level": 2,
+          "target": "k-die-wahl-vor-der-wahl"
+        }
+      ],
+      "url": "band-i-content/korrektur.json",
+      "characters": 7973,
+      "images": 1
+    },
+    {
+      "id": "oeffentlicher-versuch",
+      "title": "VI. Wer schreibt die Regeln?",
+      "startPage": 26,
+      "endPage": 34,
+      "chapters": [
+        {
+          "title": "Es hat ihnen keiner gegeben",
+          "page": 26,
+          "level": 2,
+          "target": "k-es-hat-ihnen-keiner-gegeben"
+        },
+        {
+          "title": "Was das Los weiß",
+          "page": 27,
+          "level": 2,
+          "target": "k-was-das-los-weiss"
+        },
+        {
+          "title": "Zwischen Ziehung und Entscheidung",
+          "page": 28,
+          "level": 2,
+          "target": "k-zwischen-ziehung-und-entscheidung"
+        },
+        {
+          "title": "Die Einladung auf dem Küchentisch",
+          "page": 29,
+          "level": 2,
+          "target": "k-die-einladung-auf-dem-kuechentisch"
+        },
+        {
+          "title": "Die Poller stehen noch",
+          "page": 30,
+          "level": 2,
+          "target": "k-die-poller-stehen-noch"
+        },
+        {
+          "title": "Eine Maschine, die Zustimmung macht",
+          "page": 31,
+          "level": 2,
+          "target": "k-eine-maschine-die-zustimmung-macht"
+        },
+        {
+          "title": "Wahrheit: Unausweichlich",
+          "page": 32,
+          "level": 2,
+          "target": "k-wahrheit-unausweichlich"
+        },
+        {
+          "title": "Klein anfangen, aber echt",
+          "page": 33,
+          "level": 2,
+          "target": "k-klein-anfangen-aber-echt"
+        },
+        {
+          "title": "Der Schlüsselbund",
+          "page": 34,
+          "level": 2,
+          "target": "k-der-schluesselbund"
+        }
+      ],
+      "url": "band-i-content/oeffentlicher-versuch.json",
+      "characters": 18137,
+      "images": 1
+    },
+    {
+      "id": "umdrehung",
+      "title": "VII. Die nächste Umdrehung",
+      "startPage": 35,
+      "endPage": 43,
+      "chapters": [
+        {
+          "title": "VII. Die nächste Umdrehung",
+          "page": 35,
+          "level": 1,
+          "target": "umdrehung-bild"
+        },
+        {
+          "title": "Wir wissen das",
+          "page": 36,
+          "level": 2,
+          "target": "k-wir-wissen-das"
+        },
+        {
+          "title": "Moral mit Moral",
+          "page": 37,
+          "level": 2,
+          "target": "k-moral-mit-moral"
+        },
+        {
+          "title": "Du darfst niemandem etwas wegnehmen",
+          "page": 38,
+          "level": 2,
+          "target": "k-du-darfst-niemandem-etwas-wegnehmen"
+        },
+        {
+          "title": "Warum versucht jeder, dem Rad zu entkommen?",
+          "page": 39,
+          "level": 2,
+          "target": "k-warum-versucht-jeder-dem-rad-zu-entkommen"
+        },
+        {
+          "title": "Der Streber",
+          "page": 40,
+          "level": 2,
+          "target": "k-der-streber"
+        },
+        {
+          "title": "Die Rate",
+          "page": 41,
+          "level": 2,
+          "target": "k-die-rate"
+        },
+        {
+          "title": "Warum ich mich gefreut habe",
+          "page": 42,
+          "level": 2,
+          "target": "k-warum-ich-mich-gefreut-habe"
+        },
+        {
+          "title": "Die Scheibe",
+          "page": 43,
+          "level": 2,
+          "target": "k-die-scheibe"
+        }
+      ],
+      "url": "band-i-content/umdrehung.json",
+      "characters": 13687,
+      "images": 1
+    },
+    {
+      "id": "absurdistan",
+      "title": "Zwischenspiel: Absurdistan",
+      "startPage": 44,
+      "endPage": 49,
+      "chapters": [
+        {
+          "title": "Zwischenspiel: Absurdistan",
+          "page": 44,
+          "level": 1,
+          "target": "k-zwischenspiel-absurdistan-b01"
+        },
+        {
+          "title": "Der Spatz pickt. Ich schreibe die Fußnote.",
+          "page": 45,
+          "level": 2,
+          "target": "k-der-spatz-pickt-ich-schreibe-die-fussnote"
+        },
+        {
+          "title": "Ich lese keine Bücher",
+          "page": 46,
+          "level": 2,
+          "target": "k-ich-lese-keine-buecher"
+        },
+        {
+          "title": "Die Maschine ist zurück – und geölt III",
+          "page": 47,
+          "level": 2,
+          "target": "k-die-maschine-ist-zurueck-und-geoelt-iii"
+        },
+        {
+          "title": "Amen",
+          "page": 48,
+          "level": 2,
+          "target": "k-amen"
+        },
+        {
+          "title": "Wenn sie nicht gestorben sind",
+          "page": 49,
+          "level": 2,
+          "target": "k-wenn-sie-nicht-gestorben-sind"
+        }
+      ],
+      "url": "band-i-content/absurdistan.json",
+      "characters": 14227,
+      "images": 0
+    },
+    {
+      "id": "schlussbewegung",
+      "title": "VIII. Die Tür",
+      "startPage": 50,
+      "endPage": 50,
+      "chapters": [
+        {
+          "title": "VIII. Die Tür",
+          "page": 50,
+          "level": 1,
+          "target": "k-viii-die-tuer-b01"
+        }
+      ],
+      "url": "band-i-content/schlussbewegung.json",
+      "characters": 1503,
+      "images": 0
+    },
+    {
+      "id": "quellen",
+      "title": "Woher das kommt",
+      "startPage": 51,
+      "endPage": 51,
+      "chapters": [
+        {
+          "title": "Woher das kommt",
+          "page": 51,
+          "level": 1,
+          "target": "k-woher-das-kommt-b01"
+        }
+      ],
+      "url": "band-i-content/quellen.json",
+      "characters": 1849,
+      "images": 0
+    }
+  ],
+  "crossReference": {
+    "teil-auftakt": [
+      "auftakt",
+      "auftakt-bild"
+    ],
+    "teil-beobachter": [
+      "beobachter",
+      "beobachter-bild"
+    ],
+    "teil-latte": [
+      "latte",
+      "k-ii-die-latte-liegt-am-boden-b01"
+    ],
+    "teil-systeme": [
+      "systeme",
+      "systeme-bild"
+    ],
+    "teil-eingriff": [
+      "eingriff",
+      "eingriff-bild"
+    ],
+    "teil-korrektur": [
+      "korrektur",
+      "korrektur-bild"
+    ],
+    "teil-oeffentlicher-versuch": [
+      "oeffentlicher-versuch",
+      "oeffentlicher-versuch-bild"
+    ],
+    "teil-umdrehung": [
+      "umdrehung",
+      "umdrehung-bild"
+    ],
+    "teil-absurdistan": [
+      "absurdistan",
+      "k-zwischenspiel-absurdistan-b01"
+    ],
+    "teil-schlussbewegung": [
+      "schlussbewegung",
+      "k-viii-die-tuer-b01"
+    ],
+    "teil-quellen": [
+      "quellen",
+      "k-woher-das-kommt-b01"
+    ]
+  }
+}

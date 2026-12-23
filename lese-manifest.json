@@ -1,0 +1,930 @@
+{
+ "edition": "Band I · Neufassung · 23. Dezember 2026",
+ "chapters": 51,
+ "section_count": 11,
+ "source_sha256": "4555e20d2e48e547f59f0b72eb496febe4affec56b5af0f02b9cf8132921b02d",
+ "payload_scopes": {
+  "body": "Alle Antwortbytes nach HTTP-Transferdekodierung.",
+  "html-main-inner": "Unveränderte UTF-8-Bytes nach dem ersten <main> bis vor </main>. Vom Hosting ergänzter Code außerhalb dieses Bereichs zählt nicht."
+ },
+ "sections": [
+  {
+   "section": 1,
+   "title": "Vor dem ersten Schritt",
+   "html": "/lesen/01.html",
+   "markdown": "/lesen/01.md"
+  },
+  {
+   "section": 2,
+   "title": "Der Spatz pickt",
+   "html": "/lesen/02.html",
+   "markdown": "/lesen/02.md"
+  },
+  {
+   "section": 3,
+   "title": "Das Manifest der Zynischen Kunst",
+   "html": "/lesen/03.html",
+   "markdown": "/lesen/03.md"
+  },
+  {
+   "section": 4,
+   "title": "Die Landkarte frisst das Land",
+   "html": "/lesen/04.html",
+   "markdown": "/lesen/04.md"
+  },
+  {
+   "section": 5,
+   "title": "Du bist nicht dein Formular",
+   "html": "/lesen/05.html",
+   "markdown": "/lesen/05.md"
+  },
+  {
+   "section": 6,
+   "title": "Der Ästhetisierte Koprolithismus: Die Evolution der ballistischen Emission",
+   "html": "/lesen/06.html",
+   "markdown": "/lesen/06.md"
+  },
+  {
+   "section": 7,
+   "title": "II. Die Latte liegt am Boden",
+   "html": "/lesen/07.html",
+   "markdown": "/lesen/07.md"
+  },
+  {
+   "section": 8,
+   "title": "TEIL I: DIE DIAGNOSE",
+   "html": "/lesen/08.html",
+   "markdown": "/lesen/08.md"
+  },
+  {
+   "section": 9,
+   "title": "TEIL II: DIE ANATOMIE DES VERSAGENS",
+   "html": "/lesen/09.html",
+   "markdown": "/lesen/09.md"
+  },
+  {
+   "section": 10,
+   "title": "TEIL III: DER HOCHSTAPLER-KODEX",
+   "html": "/lesen/10.html",
+   "markdown": "/lesen/10.md"
+  },
+  {
+   "section": 11,
+   "title": "TEIL IV: GOD MODE",
+   "html": "/lesen/11.html",
+   "markdown": "/lesen/11.md"
+  },
+  {
+   "section": 12,
+   "title": "EPILOG: DIE LATTE LIEGT AM BODEN",
+   "html": "/lesen/12.html",
+   "markdown": "/lesen/12.md"
+  },
+  {
+   "section": 13,
+   "title": "Niemand hat das so gewollt",
+   "html": "/lesen/13.html",
+   "markdown": "/lesen/13.md"
+  },
+  {
+   "section": 14,
+   "title": "Der Nächste bitte",
+   "html": "/lesen/14.html",
+   "markdown": "/lesen/14.md"
+  },
+  {
+   "section": 15,
+   "title": "Die Schleife, die sich für einen Beweis hält",
+   "html": "/lesen/15.html",
+   "markdown": "/lesen/15.md"
+  },
+  {
+   "section": 16,
+   "title": "Manifest der Epistemischen Autonomie",
+   "html": "/lesen/16.html",
+   "markdown": "/lesen/16.md"
+  },
+  {
+   "section": 17,
+   "title": "Drei Sätze, zwei Textbausteine",
+   "html": "/lesen/17.html",
+   "markdown": "/lesen/17.md"
+  },
+  {
+   "section": 18,
+   "title": "Wenn die Wirklichkeit nicht mitspielt",
+   "html": "/lesen/18.html",
+   "markdown": "/lesen/18.md"
+  },
+  {
+   "section": 19,
+   "title": "Die Welle reiten",
+   "html": "/lesen/19.html",
+   "markdown": "/lesen/19.md"
+  },
+  {
+   "section": 20,
+   "title": "Wer die Folgen trägt",
+   "html": "/lesen/20.html",
+   "markdown": "/lesen/20.md"
+  },
+  {
+   "section": 21,
+   "title": "Das grüne Häkchen",
+   "html": "/lesen/21.html",
+   "markdown": "/lesen/21.md"
+  },
+  {
+   "section": 22,
+   "title": "Die zweite Schicht",
+   "html": "/lesen/22.html",
+   "markdown": "/lesen/22.md"
+  },
+  {
+   "section": 23,
+   "title": "Das Gedächtnis des Fehlschlags",
+   "html": "/lesen/23.html",
+   "markdown": "/lesen/23.md"
+  },
+  {
+   "section": 24,
+   "title": "Die richtige Datei, die falsche Fassung",
+   "html": "/lesen/24.html",
+   "markdown": "/lesen/24.md"
+  },
+  {
+   "section": 25,
+   "title": "Die Wahl vor der Wahl",
+   "html": "/lesen/25.html",
+   "markdown": "/lesen/25.md"
+  },
+  {
+   "section": 26,
+   "title": "Es hat ihnen keiner gegeben",
+   "html": "/lesen/26.html",
+   "markdown": "/lesen/26.md"
+  },
+  {
+   "section": 27,
+   "title": "Was das Los weiß",
+   "html": "/lesen/27.html",
+   "markdown": "/lesen/27.md"
+  },
+  {
+   "section": 28,
+   "title": "Zwischen Ziehung und Entscheidung",
+   "html": "/lesen/28.html",
+   "markdown": "/lesen/28.md"
+  },
+  {
+   "section": 29,
+   "title": "Die Einladung auf dem Küchentisch",
+   "html": "/lesen/29.html",
+   "markdown": "/lesen/29.md"
+  },
+  {
+   "section": 30,
+   "title": "Die Poller stehen noch",
+   "html": "/lesen/30.html",
+   "markdown": "/lesen/30.md"
+  },
+  {
+   "section": 31,
+   "title": "Eine Maschine, die Zustimmung macht",
+   "html": "/lesen/31.html",
+   "markdown": "/lesen/31.md"
+  },
+  {
+   "section": 32,
+   "title": "Wahrheit: Unausweichlich",
+   "html": "/lesen/32.html",
+   "markdown": "/lesen/32.md"
+  },
+  {
+   "section": 33,
+   "title": "Klein anfangen, aber echt",
+   "html": "/lesen/33.html",
+   "markdown": "/lesen/33.md"
+  },
+  {
+   "section": 34,
+   "title": "Der Schlüsselbund",
+   "html": "/lesen/34.html",
+   "markdown": "/lesen/34.md"
+  },
+  {
+   "section": 35,
+   "title": "VII. Die nächste Umdrehung",
+   "html": "/lesen/35.html",
+   "markdown": "/lesen/35.md"
+  },
+  {
+   "section": 36,
+   "title": "Wir wissen das",
+   "html": "/lesen/36.html",
+   "markdown": "/lesen/36.md"
+  },
+  {
+   "section": 37,
+   "title": "Moral mit Moral",
+   "html": "/lesen/37.html",
+   "markdown": "/lesen/37.md"
+  },
+  {
+   "section": 38,
+   "title": "Du darfst niemandem etwas wegnehmen",
+   "html": "/lesen/38.html",
+   "markdown": "/lesen/38.md"
+  },
+  {
+   "section": 39,
+   "title": "Warum versucht jeder, dem Rad zu entkommen?",
+   "html": "/lesen/39.html",
+   "markdown": "/lesen/39.md"
+  },
+  {
+   "section": 40,
+   "title": "Der Streber",
+   "html": "/lesen/40.html",
+   "markdown": "/lesen/40.md"
+  },
+  {
+   "section": 41,
+   "title": "Die Rate",
+   "html": "/lesen/41.html",
+   "markdown": "/lesen/41.md"
+  },
+  {
+   "section": 42,
+   "title": "Warum ich mich gefreut habe",
+   "html": "/lesen/42.html",
+   "markdown": "/lesen/42.md"
+  },
+  {
+   "section": 43,
+   "title": "Die Scheibe",
+   "html": "/lesen/43.html",
+   "markdown": "/lesen/43.md"
+  },
+  {
+   "section": 44,
+   "title": "Zwischenspiel: Absurdistan",
+   "html": "/lesen/44.html",
+   "markdown": "/lesen/44.md"
+  },
+  {
+   "section": 45,
+   "title": "Der Spatz pickt. Ich schreibe die Fußnote.",
+   "html": "/lesen/45.html",
+   "markdown": "/lesen/45.md"
+  },
+  {
+   "section": 46,
+   "title": "Ich lese keine Bücher",
+   "html": "/lesen/46.html",
+   "markdown": "/lesen/46.md"
+  },
+  {
+   "section": 47,
+   "title": "Die Maschine ist zurück – und geölt III",
+   "html": "/lesen/47.html",
+   "markdown": "/lesen/47.md"
+  },
+  {
+   "section": 48,
+   "title": "Amen",
+   "html": "/lesen/48.html",
+   "markdown": "/lesen/48.md"
+  },
+  {
+   "section": 49,
+   "title": "Wenn sie nicht gestorben sind",
+   "html": "/lesen/49.html",
+   "markdown": "/lesen/49.md"
+  },
+  {
+   "section": 50,
+   "title": "VIII. Die Tür",
+   "html": "/lesen/50.html",
+   "markdown": "/lesen/50.md"
+  },
+  {
+   "section": 51,
+   "title": "Woher das kommt",
+   "html": "/lesen/51.html",
+   "markdown": "/lesen/51.md"
+  }
+ ],
+ "resources": {
+  "/lesen/01.html": {
+   "scope": "html-main-inner",
+   "bytes": 3357,
+   "sha256": "598ca60d3cccfabb406c88795b2884e4b66fd73db8f13ae8559c1f3ce6358480"
+  },
+  "/lesen/01.md": {
+   "scope": "body",
+   "bytes": 2747,
+   "sha256": "bde1608a2dbb365a85f8ac8e050fcefbac431f8a5e1ec3cc0c87baf905abaa8b"
+  },
+  "/lesen/02.html": {
+   "scope": "html-main-inner",
+   "bytes": 5473,
+   "sha256": "dbd9a597c103017e9bbb29926a64a7771e603e7652f4ab4b24cdf1096a55df2c"
+  },
+  "/lesen/02.md": {
+   "scope": "body",
+   "bytes": 4079,
+   "sha256": "acf9abfbf8da700e7c3d14c904996924b2715901deb8cfcfa0beea5c31b1c55b"
+  },
+  "/lesen/03.html": {
+   "scope": "html-main-inner",
+   "bytes": 5128,
+   "sha256": "f81383edc3421d729edaa26c071dbcb55a321308a31af15558b6b6561a73acfb"
+  },
+  "/lesen/03.md": {
+   "scope": "body",
+   "bytes": 3693,
+   "sha256": "3050b4937b2d119aa603cf80a79e7be18c8a8e5f5df4892fe122ae523cbb20cb"
+  },
+  "/lesen/04.html": {
+   "scope": "html-main-inner",
+   "bytes": 3855,
+   "sha256": "a126c993b68b23db7423d1830a116efb169165ecc9ff4cf4ec2200d56c095de9"
+  },
+  "/lesen/04.md": {
+   "scope": "body",
+   "bytes": 2753,
+   "sha256": "61aa6523ac0568da9b9e6eca71474f67bf5e3941795176fb6a306acaf6139b8d"
+  },
+  "/lesen/05.html": {
+   "scope": "html-main-inner",
+   "bytes": 4116,
+   "sha256": "59f3f262084d115eeaa71ce2af8ef2c89bd16985eed5d7f176317ee0716d6600"
+  },
+  "/lesen/05.md": {
+   "scope": "body",
+   "bytes": 2511,
+   "sha256": "9860045deea448bc82681c99a817b8e0832809172ad9c596746f11a31903ce8a"
+  },
+  "/lesen/06.html": {
+   "scope": "html-main-inner",
+   "bytes": 9872,
+   "sha256": "f1b67091405a7e53ab0b301884702f108a0c40d3efaa82a28687a211a648bd15"
+  },
+  "/lesen/06.md": {
+   "scope": "body",
+   "bytes": 7617,
+   "sha256": "eedec7057710e095d3ca860bb746499ac6c4a0ab34ee232dfe78d581a5734fe8"
+  },
+  "/lesen/07.html": {
+   "scope": "html-main-inner",
+   "bytes": 2844,
+   "sha256": "19aee7138e6243b250299840079aa2785ba81573a27e72870a53ecfc7dc242d7"
+  },
+  "/lesen/07.md": {
+   "scope": "body",
+   "bytes": 1937,
+   "sha256": "2516a4c09d3cbe2fba30776bded14a109e86767a3e120f230ccf5a0f87363ed7"
+  },
+  "/lesen/08.html": {
+   "scope": "html-main-inner",
+   "bytes": 10310,
+   "sha256": "c6a58f175b2424d1cb93ea98e467e5982647aaff802ff0481381335f39916898"
+  },
+  "/lesen/08.md": {
+   "scope": "body",
+   "bytes": 8841,
+   "sha256": "ed0e7fef81151fac83c28f53ec1c9f8581db3dfc1e6080206f929f7094480841"
+  },
+  "/lesen/09.html": {
+   "scope": "html-main-inner",
+   "bytes": 13086,
+   "sha256": "6903d7f1818ed7193771cfd430f39087f253c81a51f1cac2b31c9a96ff4c7192"
+  },
+  "/lesen/09.md": {
+   "scope": "body",
+   "bytes": 10792,
+   "sha256": "16f963ccedf90a88fbc3e9a4bc549167753952482866f5dfd9c8a164e609b4f4"
+  },
+  "/lesen/10.html": {
+   "scope": "html-main-inner",
+   "bytes": 31379,
+   "sha256": "0fad0ba656d5b60a9543f59b44c2f553d0c504662850b275e992be4a1b91d2bc"
+  },
+  "/lesen/10.md": {
+   "scope": "body",
+   "bytes": 26971,
+   "sha256": "735b44afe8a8830e9b9514e90765f2511d66756d4e6474741e3ff0b21f1b047d"
+  },
+  "/lesen/11.html": {
+   "scope": "html-main-inner",
+   "bytes": 21134,
+   "sha256": "26de335490fcd4b4c07e665fe0d97e1c37dda0c021a83efd46c02ed86db3167a"
+  },
+  "/lesen/11.md": {
+   "scope": "body",
+   "bytes": 18088,
+   "sha256": "8bf5e7651b6139e025212ee1f8ac51a481171178dad16b7244f474072026dcbe"
+  },
+  "/lesen/12.html": {
+   "scope": "html-main-inner",
+   "bytes": 4143,
+   "sha256": "da130bf72f6b660b7f24fca7ef436925b68d3948223c718aafb005c65d06b03f"
+  },
+  "/lesen/12.md": {
+   "scope": "body",
+   "bytes": 3121,
+   "sha256": "1b9a07166089747ae60c9e5cb4780a3bee6f1106c1ae00bb1a58678f4039bc78"
+  },
+  "/lesen/13.html": {
+   "scope": "html-main-inner",
+   "bytes": 2767,
+   "sha256": "19db0603f927210167d5e176682092363e21469421107f2951b5ae4c007eadcb"
+  },
+  "/lesen/13.md": {
+   "scope": "body",
+   "bytes": 1916,
+   "sha256": "80877f8bd967d939f3d19363d95d30f7d4fefba0d2cfd8e5135908ea81d799f3"
+  },
+  "/lesen/14.html": {
+   "scope": "html-main-inner",
+   "bytes": 4095,
+   "sha256": "291ae8353d63e8898a8e5d30e7afa2af26a6fdd1b1e2fda370bae6a05bc4e843"
+  },
+  "/lesen/14.md": {
+   "scope": "body",
+   "bytes": 2313,
+   "sha256": "7ed048fb798b4db1b10b12d32c52d0f3417a5fe9ac59aa6a2656ae236ca590ac"
+  },
+  "/lesen/15.html": {
+   "scope": "html-main-inner",
+   "bytes": 3189,
+   "sha256": "072d50e37a44ca903d323abbbc1b9d1e99ca98a8fbfb20eaa48c045aa7f061ea"
+  },
+  "/lesen/15.md": {
+   "scope": "body",
+   "bytes": 2183,
+   "sha256": "3dcb14da1de5879aef3f81b08757bf834f239e96f2ddc033c885e3e9f90a081f"
+  },
+  "/lesen/16.html": {
+   "scope": "html-main-inner",
+   "bytes": 11777,
+   "sha256": "b9059725bd43c31c21a0eaa1516c7397f12c1a90d6eac85be81deeff294fd865"
+  },
+  "/lesen/16.md": {
+   "scope": "body",
+   "bytes": 8809,
+   "sha256": "4da23361abe2a7e5cf4e401f81eec49115f7eb17578d39051900ceb5e20cb300"
+  },
+  "/lesen/17.html": {
+   "scope": "html-main-inner",
+   "bytes": 2655,
+   "sha256": "f0c3b1a6666ad41260170ba604e205c058bc892d31c5580773a89eea0d1b849c"
+  },
+  "/lesen/17.md": {
+   "scope": "body",
+   "bytes": 1540,
+   "sha256": "817052d7f2b2d9d3f0c09ed83ef9aff36bea2af60927e4877c31e686366aae3d"
+  },
+  "/lesen/18.html": {
+   "scope": "html-main-inner",
+   "bytes": 4735,
+   "sha256": "5a79d3d1aef60a253b162234c3f37213bfe5df7ca604e70ae810b166be82e99c"
+  },
+  "/lesen/18.md": {
+   "scope": "body",
+   "bytes": 3373,
+   "sha256": "c662c175015ccd7b43f35209910e6616120ce6945605645de255142d20a62e89"
+  },
+  "/lesen/19.html": {
+   "scope": "html-main-inner",
+   "bytes": 4085,
+   "sha256": "a6d7883929a3eda2087d2b67fdcce2b7055c5a83ff56cc69e2984c157ce7e4aa"
+  },
+  "/lesen/19.md": {
+   "scope": "body",
+   "bytes": 2955,
+   "sha256": "1dd53e1973d7734b183474bb05d836db11464d6826cf003981c1584c1e9f5944"
+  },
+  "/lesen/20.html": {
+   "scope": "html-main-inner",
+   "bytes": 3398,
+   "sha256": "204e8a1e1c2a0e93d21534af9eb1912abfea7982e49cc05e6bb04a66d6572865"
+  },
+  "/lesen/20.md": {
+   "scope": "body",
+   "bytes": 1867,
+   "sha256": "edd037cdf02adee38c30db0695e9531b1e30a2274e4e4fdc610864a86d97582b"
+  },
+  "/lesen/21.html": {
+   "scope": "html-main-inner",
+   "bytes": 4066,
+   "sha256": "b17a943e30d8e4d9f9ee22106a57f53363b775331c0c71b6af6bc7a448e4341f"
+  },
+  "/lesen/21.md": {
+   "scope": "body",
+   "bytes": 3160,
+   "sha256": "faf0faa5077037ae9f8f32b0d9a497a13ed105a69efdab5cf6c288cefd87da3b"
+  },
+  "/lesen/22.html": {
+   "scope": "html-main-inner",
+   "bytes": 2535,
+   "sha256": "649493c9d669b0db1329e376c4cb6ba20f569abe8033d3e9400cb53551c13f1b"
+  },
+  "/lesen/22.md": {
+   "scope": "body",
+   "bytes": 1612,
+   "sha256": "6a476eb8e8a715eb6557a69fd1b54092f87dccccfd05943c21454a76fd77919a"
+  },
+  "/lesen/23.html": {
+   "scope": "html-main-inner",
+   "bytes": 1732,
+   "sha256": "d663e072fba90f79e5b51d8439f85b71e70d0723d322f50c95946ab1fdf6a6d4"
+  },
+  "/lesen/23.md": {
+   "scope": "body",
+   "bytes": 1290,
+   "sha256": "019924b39cef40690c70a4c020867bada763d57076843aef007632971ac192f6"
+  },
+  "/lesen/24.html": {
+   "scope": "html-main-inner",
+   "bytes": 3102,
+   "sha256": "5fb5d6cc77bb0531f378340d986c8b58b096c0ffe2795c848237c2e5519d0d05"
+  },
+  "/lesen/24.md": {
+   "scope": "body",
+   "bytes": 1502,
+   "sha256": "432df47f75d1887d930ab4811b1f2be9fc68f1061b9c940f92232445d51837c0"
+  },
+  "/lesen/25.html": {
+   "scope": "html-main-inner",
+   "bytes": 2306,
+   "sha256": "3273f66b2e90d4bfbddf8ad8357d80fc882582bbcc7d196e37ca1414ac0956ef"
+  },
+  "/lesen/25.md": {
+   "scope": "body",
+   "bytes": 1556,
+   "sha256": "e83911b28f947ce1f3f1ecece580317fe70a4556cf6d6a093d38ab701f48ec8d"
+  },
+  "/lesen/26.html": {
+   "scope": "html-main-inner",
+   "bytes": 3794,
+   "sha256": "edb758ca6325ddaab4cb39adb99bc0dcb88d8a62a3e0c3f1a1af414a0eae2d05"
+  },
+  "/lesen/26.md": {
+   "scope": "body",
+   "bytes": 2357,
+   "sha256": "9e5efc2497b2b2c8e65d934e53fbb45d4643523f08562e14c5c081f6b08150f5"
+  },
+  "/lesen/27.html": {
+   "scope": "html-main-inner",
+   "bytes": 5480,
+   "sha256": "b778fcc47574bfe9ed5ab1518e23a5123384155cd312f2aaf0e04a1a32298224"
+  },
+  "/lesen/27.md": {
+   "scope": "body",
+   "bytes": 3813,
+   "sha256": "a0bcc78e873227afaa5a2c59fd8c7daa520d1aaf43bb9e3f8c584d73f02316bb"
+  },
+  "/lesen/28.html": {
+   "scope": "html-main-inner",
+   "bytes": 3227,
+   "sha256": "fdc8e32a3d37c29616d6a195ad7173d6a03850c39497f3e4a0501d88b9e6d7d0"
+  },
+  "/lesen/28.md": {
+   "scope": "body",
+   "bytes": 1880,
+   "sha256": "2804043e9eac82812edcf6e65e769ba91fc070cfa89cfcb5e309bc6852df156f"
+  },
+  "/lesen/29.html": {
+   "scope": "html-main-inner",
+   "bytes": 4003,
+   "sha256": "2d19344351680e1c8136df1a5a9cf06391a1b891299ab3a6f639fdcdda622824"
+  },
+  "/lesen/29.md": {
+   "scope": "body",
+   "bytes": 2576,
+   "sha256": "54fee0deb010ef7d74a849968387d4a23fc35d88123386b8a01a332a9feb67f2"
+  },
+  "/lesen/30.html": {
+   "scope": "html-main-inner",
+   "bytes": 4074,
+   "sha256": "1a1f3c5fc000266a217da47168b7a1bb6c43ad72a3d74dcfb84749d4ce2e5afd"
+  },
+  "/lesen/30.md": {
+   "scope": "body",
+   "bytes": 3093,
+   "sha256": "14bbe7f16ee59b06d0f868a453edc90e463429dd5778d008cfe1563696eb9d05"
+  },
+  "/lesen/31.html": {
+   "scope": "html-main-inner",
+   "bytes": 3009,
+   "sha256": "6bdd6f55c0994f0f6316bcb6faf3821e05d23cd64db0498993be29bff0d53255"
+  },
+  "/lesen/31.md": {
+   "scope": "body",
+   "bytes": 1498,
+   "sha256": "26bafde5d93eae397826d39583880430447448013650fbf9e62d20c4c0ba1ae0"
+  },
+  "/lesen/32.html": {
+   "scope": "html-main-inner",
+   "bytes": 2558,
+   "sha256": "ab347ff49b12e6c6e252ef3c41726ecd385759c7514b881ac306cbb6c454c2f7"
+  },
+  "/lesen/32.md": {
+   "scope": "body",
+   "bytes": 1701,
+   "sha256": "65941d567cfdd1d515b8487334bb4ad5c4cd4f21c66141631114c9aa726f0eb4"
+  },
+  "/lesen/33.html": {
+   "scope": "html-main-inner",
+   "bytes": 2793,
+   "sha256": "1356baaf573f8b337029d09b0565d1e3451c7e11e3dfcd8712af96e941792a57"
+  },
+  "/lesen/33.md": {
+   "scope": "body",
+   "bytes": 1647,
+   "sha256": "e79bf9dfa52cdd1714de1863b0b68648d9bea9275bbbcd6ef56156bfc6532ce2"
+  },
+  "/lesen/34.html": {
+   "scope": "html-main-inner",
+   "bytes": 2744,
+   "sha256": "47400d2428e40922f12211266b3cd31cc16d946f1e19cb558bafc4f6f11e07f0"
+  },
+  "/lesen/34.md": {
+   "scope": "body",
+   "bytes": 1850,
+   "sha256": "d24fa4d3b99306d97e87ca6c71ce79fbc9a61ae7c869eac1dcfb1c03117aa8c6"
+  },
+  "/lesen/35.html": {
+   "scope": "html-main-inner",
+   "bytes": 1167,
+   "sha256": "2c23cf840796e92eb2c5f9f95a2ec691d072482733d7c1357bb6344ff256a3b4"
+  },
+  "/lesen/35.md": {
+   "scope": "body",
+   "bytes": 765,
+   "sha256": "1d89b22bfcbe0c4a3c60741aa2e23ec29b26cfa2770b6e3664cb96a9417a4462"
+  },
+  "/lesen/36.html": {
+   "scope": "html-main-inner",
+   "bytes": 1648,
+   "sha256": "98acbeb46e04676c797f038360b82ff336a8f7c4eb697407eecb300d93cad0cc"
+  },
+  "/lesen/36.md": {
+   "scope": "body",
+   "bytes": 1075,
+   "sha256": "6c03368c212fb38d6fefeda2b1a321425bb38fbaae2ddd0eedea2579a4331b31"
+  },
+  "/lesen/37.html": {
+   "scope": "html-main-inner",
+   "bytes": 1417,
+   "sha256": "c61c8ccd93621e0b8b0c1dab8afa66821f14d073b42f3edf3f3515500e86e8ec"
+  },
+  "/lesen/37.md": {
+   "scope": "body",
+   "bytes": 939,
+   "sha256": "ce82abaab3864c050973f14e6ce23724cf5c1b16f0b29243a7d542ec9382cf04"
+  },
+  "/lesen/38.html": {
+   "scope": "html-main-inner",
+   "bytes": 2033,
+   "sha256": "8de5b01124995a83a6a693abf21cd82e9002bbba2831521f22a721051ff7f2f9"
+  },
+  "/lesen/38.md": {
+   "scope": "body",
+   "bytes": 1303,
+   "sha256": "0b14e7c233a6c1eac412d6d60718e28f0f09d1aef30d87da4c862ece72f810cd"
+  },
+  "/lesen/39.html": {
+   "scope": "html-main-inner",
+   "bytes": 3202,
+   "sha256": "404f278819c426fd53ef085aa6ca34c6d738bb571933a5dc0afe484b30dd24f8"
+  },
+  "/lesen/39.md": {
+   "scope": "body",
+   "bytes": 2201,
+   "sha256": "f37f5b9abb7d2f85a155ec2b6ec4dbd513a9a0fa14d085c543718b0e7c5f2bb2"
+  },
+  "/lesen/40.html": {
+   "scope": "html-main-inner",
+   "bytes": 4394,
+   "sha256": "7c9a309a02fe63cec75258a30cb5200820136dc32b34acbf652630f8008dc433"
+  },
+  "/lesen/40.md": {
+   "scope": "body",
+   "bytes": 3354,
+   "sha256": "3931bb68bdd2847df59ce580dba7adb11345372cb26f37274f67ee9e64c6b3fe"
+  },
+  "/lesen/41.html": {
+   "scope": "html-main-inner",
+   "bytes": 1850,
+   "sha256": "67bf7d74d28fd6c987960f784a976ead078a404e89ad451c825cc556eae85fbe"
+  },
+  "/lesen/41.md": {
+   "scope": "body",
+   "bytes": 1306,
+   "sha256": "f6792cc194d660060d321ed07eae6e5153d45ba63b06b745eb710cdd5f7e3752"
+  },
+  "/lesen/42.html": {
+   "scope": "html-main-inner",
+   "bytes": 1476,
+   "sha256": "e54c379a4625e4b80ae22a2bbb7838ecb3bf88c69fd6801158c3ae36079ea4f0"
+  },
+  "/lesen/42.md": {
+   "scope": "body",
+   "bytes": 915,
+   "sha256": "eca537a97662a95fda8ca8def1094f784e2d0cd3b10274b068fbd4c6d2a23f52"
+  },
+  "/lesen/43.html": {
+   "scope": "html-main-inner",
+   "bytes": 5235,
+   "sha256": "d1f76bcc5baed1ba29e29eb8e37735838a407a60249719f13144dd4a885e405e"
+  },
+  "/lesen/43.md": {
+   "scope": "body",
+   "bytes": 3685,
+   "sha256": "e2692ea34f107933c7f871a016e992bed3229a69693f790346a3314a86ee63f2"
+  },
+  "/lesen/44.html": {
+   "scope": "html-main-inner",
+   "bytes": 567,
+   "sha256": "521ce411bd9803a6a4f918030a577338d2a7af7fc01a0e907dc633cd3a70d166"
+  },
+  "/lesen/44.md": {
+   "scope": "body",
+   "bytes": 206,
+   "sha256": "7abfc06c937fe0622e977f2caaa5a37a4b4327f5a9e8bb10ab22e1e1eb5359c3"
+  },
+  "/lesen/45.html": {
+   "scope": "html-main-inner",
+   "bytes": 2996,
+   "sha256": "cfb32e6699cd441d89a56d5aa27269ae7a497743c13733c16cb2c89816c9cfd1"
+  },
+  "/lesen/45.md": {
+   "scope": "body",
+   "bytes": 1434,
+   "sha256": "0b7b035a7a80cad39fa5a64012c476d10f6b9371c9f3813183520464dfd5670b"
+  },
+  "/lesen/46.html": {
+   "scope": "html-main-inner",
+   "bytes": 12252,
+   "sha256": "c9f1f6e10f690d8a40409e32b6a3083a222fd6cc985b2e6d2d3e46ddb80417bc"
+  },
+  "/lesen/46.md": {
+   "scope": "body",
+   "bytes": 7604,
+   "sha256": "98a8cd83557b5031d436b9ccfab23117afc6805cfd2d4659de9fd8c6b5a879ee"
+  },
+  "/lesen/47.html": {
+   "scope": "html-main-inner",
+   "bytes": 7082,
+   "sha256": "b9f6cd09bbf0d4ab76e274de40243dd57a453265351134b935ad36d16429da12"
+  },
+  "/lesen/47.md": {
+   "scope": "body",
+   "bytes": 3020,
+   "sha256": "21d6a376a634f5f0c7075008420538453a5aff339977e0e8dfee3299bdf09869"
+  },
+  "/lesen/48.html": {
+   "scope": "html-main-inner",
+   "bytes": 5240,
+   "sha256": "71e7b7b91ffb54521bac6a729b18232bfc2853f31ff2bd9206c90184f5f79b36"
+  },
+  "/lesen/48.md": {
+   "scope": "body",
+   "bytes": 3174,
+   "sha256": "896ab7b78ebfbabf1930d5c4ed6a12117f50f27012b39465e7eedb06ad5767c6"
+  },
+  "/lesen/49.html": {
+   "scope": "html-main-inner",
+   "bytes": 3303,
+   "sha256": "fb5ffe6e72639fc723647f637b11320ff2e7ef337ac66b21c7ba22b46cfda025"
+  },
+  "/lesen/49.md": {
+   "scope": "body",
+   "bytes": 1402,
+   "sha256": "34d518e74d6d572fdab466afec82073dcb9447a699c5e54ecfdb57de0caece62"
+  },
+  "/lesen/50.html": {
+   "scope": "html-main-inner",
+   "bytes": 2441,
+   "sha256": "a464cbe7f1885b6a61e8c6d41ae3c6b8f4b60b46805a169075c232ac6549e4bf"
+  },
+  "/lesen/50.md": {
+   "scope": "body",
+   "bytes": 1666,
+   "sha256": "10a20ba43e980e20c9939e5bf4ab1fe2b3b99cebd38f465622fb1072686312ac"
+  },
+  "/lesen/51.html": {
+   "scope": "html-main-inner",
+   "bytes": 3211,
+   "sha256": "f251ed262c75f1fa0328a9b72e0267a1be4f0eb1a831882ad4051c9db09e7b4c"
+  },
+  "/lesen/51.md": {
+   "scope": "body",
+   "bytes": 2490,
+   "sha256": "ec690f580f8a0a368b163b11bf69fc3f956328e4ec568c56db5603c4b2219b77"
+  },
+  "/machine.html": {
+   "scope": "html-main-inner",
+   "bytes": 250630,
+   "sha256": "afa94c1a055a890f4b9e8a3f45198593afeb4fd41cc303b7b99ccaa0b2735282"
+  },
+  "/text/auftakt.html": {
+   "scope": "html-main-inner",
+   "bytes": 3346,
+   "sha256": "42711ec300940f34740388f0e17ac499c4c057d0dbc001ca6c34827e9c76a719"
+  },
+  "/text/beobachter.html": {
+   "scope": "html-main-inner",
+   "bytes": 26967,
+   "sha256": "ad0a9d639e401952730603bdb9f7dc169d01711afd6e83c7c8235b75fc127a58"
+  },
+  "/text/latte.html": {
+   "scope": "html-main-inner",
+   "bytes": 80914,
+   "sha256": "8926074cc73a22f096f5d833815e04d98fab4e923f668235c62faac22a85cbcb"
+  },
+  "/text/systeme.html": {
+   "scope": "html-main-inner",
+   "bytes": 23003,
+   "sha256": "3d16bfca4f1890a662c1fd91b1d3f609548a7ab9a156c0b69242d11fcc7543df"
+  },
+  "/text/eingriff.html": {
+   "scope": "html-main-inner",
+   "bytes": 11438,
+   "sha256": "3363eb545eb857c375a8d59b0511a4e34f16457a21e6f2123d1a2576cd838867"
+  },
+  "/text/korrektur.html": {
+   "scope": "html-main-inner",
+   "bytes": 12314,
+   "sha256": "e290b7a8b51862f8f05de39dcb3c13c36c262ec1abcddc23b22b9ee3586ff898"
+  },
+  "/text/oeffentlicher-versuch.html": {
+   "scope": "html-main-inner",
+   "bytes": 28860,
+   "sha256": "10c347a4fdfdddf6807ad6e71d9d3d1b8b51c893f9f68c94436dc39aad982908"
+  },
+  "/text/umdrehung.html": {
+   "scope": "html-main-inner",
+   "bytes": 19610,
+   "sha256": "98f2db997f062d9793451c07e7324f8edd1e22f6e7d52b7633332748e13e1eef"
+  },
+  "/text/absurdistan.html": {
+   "scope": "html-main-inner",
+   "bytes": 29420,
+   "sha256": "44829b7119ceab085c4dd553518848639fee7bff436d6b3b5afe070d099e8b07"
+  },
+  "/text/schlussbewegung.html": {
+   "scope": "html-main-inner",
+   "bytes": 2298,
+   "sha256": "e81afb14f1f34de13e27bb1f43a265773edd4a7d05d3d9d6806425f542cdb7d4"
+  },
+  "/text/quellen.html": {
+   "scope": "html-main-inner",
+   "bytes": 3168,
+   "sha256": "c85d4af5029efa8ba9904c722563ddf271fe085019fefbdbdefdc1cb151795a8"
+  },
+  "/werk.md": {
+   "scope": "body",
+   "bytes": 183263,
+   "sha256": "03d864362c15e1acf514000e3caaf7bf1dcead8328b8db0c79a6adc007f5db5a"
+  },
+  "/llms-full.txt": {
+   "scope": "body",
+   "bytes": 178962,
+   "sha256": "d016a9564f47c1a9e2d974d5e007d1ee0641502e86e702044572dd05ee60ea9a"
+  },
+  "/leseexperiment/fassung-a.txt": {
+   "scope": "body",
+   "bytes": 178962,
+   "sha256": "d016a9564f47c1a9e2d974d5e007d1ee0641502e86e702044572dd05ee60ea9a"
+  },
+  "/leseexperiment/fassung-b.txt": {
+   "scope": "body",
+   "bytes": 176306,
+   "sha256": "ba7cbdbe04d7634c3fd44cd2c6b842ed51fc20a020a14eb09ae3e9fc91deb445"
+  },
+  "/leseexperiment/protokoll.md": {
+   "scope": "body",
+   "bytes": 1512,
+   "sha256": "6940357d83cc85ccc73898b02761e49e48953dab5ba59f37b45872f98138243c"
+  },
+  "/leseexperiment/pruefsummen.json": {
+   "scope": "body",
+   "bytes": 774,
+   "sha256": "0620eb8339c373ed7472062bd2a5418160bdb5021f0cd078b0a992eb9c0b7b27"
+  },
+  "/leseexperiment.html": {
+   "scope": "html-main-inner",
+   "bytes": 993,
+   "sha256": "0560f657b5bb076a79d6f5c5049c0395718acd3aae53d9d41dd5075b7ef58db7"
+  },
+  "/llms.txt": {
+   "scope": "body",
+   "bytes": 10100,
+   "sha256": "fdc2aedba96850228b5f239b4b1a159f95741f64555f738b6e8bc2ab50b8407e"
+  }
+ }
+}

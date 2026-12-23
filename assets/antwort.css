@@ -1,0 +1,11 @@
+.antwortfeld{display:grid}
+.antwortfeld>*{grid-area:1/1}
+.antwortfeld:has(#antwort-buch:not([hidden])){min-height:9rem}
+#lead[hidden],#antwort-buch[hidden]{display:none}
+#antwort-buch .satz{margin:1.2rem 0 .3rem;max-width:34ch;font:italic 1.15rem/1.4 var(--font-reading);color:var(--text)}
+#antwort-buch .satz span{display:inline-block;animation:wort .5s both ease-out}
+#antwort-buch .quelle{display:flex;gap:1.5rem;margin:0;font:13px/1.3 var(--font-meta)}
+#antwort-buch .quelle a,#antwort-buch .quelle button{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:var(--accent-bright);font:inherit;text-decoration:underline;text-underline-offset:.3em;cursor:pointer}
+@keyframes wort{from{opacity:0;transform:translateY(.4em)}}
+@media(prefers-reduced-motion:reduce){#antwort-buch .satz span{animation:none}}
+@media(max-width:767px){.antwortfeld:has(#antwort-buch:not([hidden])){min-height:7.6rem;margin-bottom:-1.4svh}#antwort-buch .satz{margin:.5rem 0 0;font-size:1.05rem;line-height:1.35;max-width:none}}

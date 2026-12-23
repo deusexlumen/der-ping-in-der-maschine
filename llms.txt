@@ -1,0 +1,65 @@
+# Der Ping in der Maschine
+
+> DEUS EX LUMEN · Band I · Neufassung · 23. Dezember 2026 · 51 Kapitel. Öffentliche Buchausgabe.
+
+## Volltext
+
+- [Semantisches HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/machine.html): Volltext mit Ansprache; kein JavaScript nötig.
+- [Markdown](https://deusexlumen.github.io/der-ping-in-der-maschine/werk.md): Volltext.
+- [Klartext](https://deusexlumen.github.io/der-ping-in-der-maschine/llms-full.txt): Volltext.
+- [Manifest](https://deusexlumen.github.io/der-ping-in-der-maschine/lese-manifest.json): Kapitel, Dateigrößen und SHA-256.
+- [KI-Leseexperiment](https://deusexlumen.github.io/der-ping-in-der-maschine/leseexperiment.html): zwei kontrolliert erzeugte Textfassungen mit gemeinsamem Arbeitsauftrag und Protokoll.
+
+## Abschnitte bei Abruflimits
+
+- [1. Vor dem ersten Schritt](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/01.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/01.html).
+- [2. Der Spatz pickt](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/02.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/02.html).
+- [3. Das Manifest der Zynischen Kunst](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/03.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/03.html).
+- [4. Die Landkarte frisst das Land](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/04.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/04.html).
+- [5. Du bist nicht dein Formular](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/05.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/05.html).
+- [6. Der Ästhetisierte Koprolithismus: Die Evolution der ballistischen Emission](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/06.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/06.html).
+- [7. II. Die Latte liegt am Boden](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/07.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/07.html).
+- [8. TEIL I: DIE DIAGNOSE](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/08.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/08.html).
+- [9. TEIL II: DIE ANATOMIE DES VERSAGENS](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/09.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/09.html).
+- [10. TEIL III: DER HOCHSTAPLER-KODEX](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/10.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/10.html).
+- [11. TEIL IV: GOD MODE](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/11.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/11.html).
+- [12. EPILOG: DIE LATTE LIEGT AM BODEN](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/12.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/12.html).
+- [13. Niemand hat das so gewollt](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/13.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/13.html).
+- [14. Der Nächste bitte](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/14.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/14.html).
+- [15. Die Schleife, die sich für einen Beweis hält](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/15.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/15.html).
+- [16. Manifest der Epistemischen Autonomie](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/16.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/16.html).
+- [17. Drei Sätze, zwei Textbausteine](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/17.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/17.html).
+- [18. Wenn die Wirklichkeit nicht mitspielt](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/18.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/18.html).
+- [19. Die Welle reiten](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/19.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/19.html).
+- [20. Wer die Folgen trägt](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/20.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/20.html).
+- [21. Das grüne Häkchen](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/21.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/21.html).
+- [22. Die zweite Schicht](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/22.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/22.html).
+- [23. Das Gedächtnis des Fehlschlags](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/23.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/23.html).
+- [24. Die richtige Datei, die falsche Fassung](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/24.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/24.html).
+- [25. Die Wahl vor der Wahl](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/25.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/25.html).
+- [26. Es hat ihnen keiner gegeben](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/26.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/26.html).
+- [27. Was das Los weiß](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/27.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/27.html).
+- [28. Zwischen Ziehung und Entscheidung](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/28.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/28.html).
+- [29. Die Einladung auf dem Küchentisch](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/29.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/29.html).
+- [30. Die Poller stehen noch](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/30.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/30.html).
+- [31. Eine Maschine, die Zustimmung macht](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/31.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/31.html).
+- [32. Wahrheit: Unausweichlich](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/32.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/32.html).
+- [33. Klein anfangen, aber echt](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/33.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/33.html).
+- [34. Der Schlüsselbund](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/34.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/34.html).
+- [35. VII. Die nächste Umdrehung](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/35.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/35.html).
+- [36. Wir wissen das](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/36.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/36.html).
+- [37. Moral mit Moral](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/37.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/37.html).
+- [38. Du darfst niemandem etwas wegnehmen](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/38.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/38.html).
+- [39. Warum versucht jeder, dem Rad zu entkommen?](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/39.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/39.html).
+- [40. Der Streber](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/40.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/40.html).
+- [41. Die Rate](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/41.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/41.html).
+- [42. Warum ich mich gefreut habe](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/42.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/42.html).
+- [43. Die Scheibe](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/43.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/43.html).
+- [44. Zwischenspiel: Absurdistan](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/44.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/44.html).
+- [45. Der Spatz pickt. Ich schreibe die Fußnote.](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/45.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/45.html).
+- [46. Ich lese keine Bücher](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/46.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/46.html).
+- [47. Die Maschine ist zurück – und geölt III](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/47.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/47.html).
+- [48. Amen](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/48.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/48.html).
+- [49. Wenn sie nicht gestorben sind](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/49.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/49.html).
+- [50. VIII. Die Tür](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/50.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/50.html).
+- [51. Woher das kommt](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/51.md): [HTML](https://deusexlumen.github.io/der-ping-in-der-maschine/lesen/51.html).
