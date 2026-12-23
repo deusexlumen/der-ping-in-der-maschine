@@ -1,6 +1,6 @@
-// Ping senden: nach dem Echo antwortet das Buch mit einer wörtlichen Stelle.
+// Ping senden: das Buch antwortet mit einer wörtlichen Stelle.
 const $ = (s) => document.querySelector(s);
-const feld = $('#antwort-buch'), lead = $('#lead'), echo = $('#echo');
+const feld = $('#antwort-buch'), lead = $('#lead');
 const ruhig = matchMedia('(prefers-reduced-motion: reduce)');
 const el = (tag, text, attrs) => Object.assign(document.createElement(tag), { textContent: text }, attrs);
 let alle, stapel = [], letzte;
@@ -38,11 +38,12 @@ async function antworte() {
   feld.replaceChildren(satz, quelle);
 }
 
-// Das Echo zeigt erst „Ping n …“ und nach der Laufzeit den Abstand. Dann kommt die Antwort.
-new MutationObserver(() => {
-  const t = echo.textContent;
-  if (t && !/^Ping \d/.test(t)) antworte();
-}).observe(echo, { childList: true, characterData: true, subtree: true });
+// Der Faden braucht einen Moment bis zur Maschine und zurück.
+let warte;
+$('#ping-button').addEventListener('click', () => {
+  clearTimeout(warte);
+  warte = setTimeout(antworte, 600);
+});
 
 // Das Terminal in Teil IV beginnt von selbst, sobald man es sieht.
 const terminal = $('#ding-ping');
